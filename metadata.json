@@ -1,0 +1,5 @@
+{
+  "name": "IntelliStudent ERP",
+  "description": "An integrated student management ERP system powered by AI. It provides a comprehensive dashboard for tracking student enrollment, courses, and faculty, along with an AI assistant to generate insights from your data.",
+  "requestFramePermissions": []
+}
